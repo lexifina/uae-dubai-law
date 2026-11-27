@@ -2,15 +2,15 @@
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the law of Dubai, United Arab Emirates, which global-law reads at `united-arab-emirates/dubai/acts/`.
 
-The law of the Emirate of Dubai (United Arab Emirates) as a git history: one file per article where its numbering permits, one commit per law, dated the day it took effect and credited to the law itself. `git blame` names the law behind every paragraph; checking out a date gives the acts in force that day.
+The law of the Emirate of Dubai (United Arab Emirates) as a git history: one file per article where its numbering permits, one commit per law, decree or judgment, dated the day it took effect and credited to the law or court itself. `git blame` names the law behind every paragraph; checking out a date gives the acts in force that day.
 
-It follows the shared design of [lexifina/global-law](https://github.com/lexifina/global-law), which places it at `ae-du/`.
+It follows the shared design of [lexifina/global-law](https://github.com/lexifina/global-law).
 
-The text is the English version the Supreme Legislation Committee publishes. The Committee notes that the Arabic text prevails: "Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail."
+The Arabic texts in `التشريعات/` are those of the Dubai Legislation Portal. The texts in `law/` and `decree/` are the English version the Supreme Legislation Committee publishes; the Committee notes that the Arabic text prevails: "Every effort has been made to produce an accurate and complete English version of this legislation. However, for the purpose of its interpretation and application, reference must be made to the original Arabic text. In case of conflict, the Arabic text will prevail."
 
 ## What this repository holds
 
-110 acts so far: Laws and Decrees of the Ruler of Dubai that the portal lists as "In Force" and that have never been amended, each as enacted, added in parts of about forty. Acts in force as amended, acts no longer in force, and resolutions, orders and other instruments are not included yet.
+Dubai legislation in Arabic as the Dubai Legislation Portal publishes it (317 instruments in `التشريعات/`, 1995-2026: 159 laws, 54 decrees, 24 Executive Council resolutions and 80 other decisions, circulars and regulations); the Supreme Legislation Committee's English text of 212 laws and decrees, one file per article (`law/`, `decree/`, 1992-2026); and 1,450 judgments and orders of the DIFC Courts (2007-2021). [`STRUCTURE.md`](STRUCTURE.md) sets out the folders. The table below lists the first 110 English acts, under the folder names they had before `law/<year>/<number>/` and `decree/<year>/<number>/`.
 
 | Folder | Act | In force from |
 | --- | --- | --- |
