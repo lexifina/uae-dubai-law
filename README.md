@@ -10,7 +10,7 @@ The Arabic texts in `التشريعات/` are those of the Dubai Legislation Por
 
 ## What this repository holds
 
-Dubai legislation in Arabic as the Dubai Legislation Portal publishes it (317 instruments in `التشريعات/`, 1995-2026: 159 laws, 54 decrees, 24 Executive Council resolutions and 80 other decisions, circulars and regulations); the Supreme Legislation Committee's English text of 212 laws and decrees, one file per article (`law/`, `decree/`, 1992-2026); and 1,450 judgments and orders of the DIFC Courts (2007-2021). [`STRUCTURE.md`](STRUCTURE.md) sets out the folders. The table below lists the first 110 English acts, under the folder names they had before `law/<year>/<number>/` and `decree/<year>/<number>/`.
+Dubai legislation in Arabic as the Dubai Legislation Portal publishes it (317 instruments in `التشريعات/`, 1995-2026: 159 laws, 54 decrees, 24 Executive Council resolutions and 80 other decisions, circulars and regulations); the Supreme Legislation Committee's English text of 212 laws and decrees, one file per article (`law/`, `decree/`, 1992-2026); and court decisions in `المحاكم/`: judgments of the Dubai Court of Cassation (Dubai Courts, Arabic) and judgments and orders of the DIFC Courts (English, 2007 onwards). [`STRUCTURE.md`](STRUCTURE.md) sets out the folders. The table below lists the first 110 English acts, under the folder names they had before `law/<year>/<number>/` and `decree/<year>/<number>/`.
 
 | Folder | Act | In force from |
 | --- | --- | --- |
