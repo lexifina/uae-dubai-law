@@ -27,5 +27,19 @@ The source is credited: Source: Supreme Legislation Committee in the Emirate of 
 This repository is not an official publication. The English version is not authoritative; the Arabic text published
 in the Official Gazette of the Government of Dubai prevails.
 
+Court decisions in `المحاكم/`:
+
+- Dubai Courts, Court of Cassation judgments (`المحاكم/محاكم-دبي/`): published by Dubai Courts on
+  https://www.dc.gov.ae/PublicServices/LatestVerdicts.aspx ("نشر الأحكام"), parties already reduced to initials by
+  the Courts. Mobile numbers and e-mail addresses in a judgment's text are replaced by Lexifina (front matter
+  `redacted`). Source credited: Dubai Courts.
+- DIFC Courts judgments and orders (`المحاكم/difc-courts/`): published by the Dubai International Financial Centre
+  Courts at https://www.difccourts.ae/rules-and-decisions/judgements-orders/. The site's terms reserve
+  republication. Source credited: DIFC Courts.
+
+Court judgments are official documents excluded from copyright protection by Federal Decree-Law No. 38 of 2021,
+art. 3(2) ("الأحكام القضائية", quoted above); this record relies on that exemption and takes each judgment's own text
+only.
+
 Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are
 dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
